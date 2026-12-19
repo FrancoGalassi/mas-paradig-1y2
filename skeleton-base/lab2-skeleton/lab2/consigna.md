@@ -286,7 +286,7 @@ Completar `Main.scala` para que el sistema ejecute el flujo completo:
 ```
 Diccionario cargado: 54 entidades.
 
-Descargando posts de: https://www.reddit.com/r/scala/.json?count=10
+Descargando posts de: http://localhost:8123/r/scala/.json
 
 Post: "Scala 3.3 LTS released"
 Entidades detectadas:
